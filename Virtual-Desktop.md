@@ -30,6 +30,5 @@ echo 'load-module module-null-sink sink_name=virtual sink_properties=device.desc
 ```
 
 ```
-docker compose up -d
 docker compose exec sh pulseaudio
 ```
