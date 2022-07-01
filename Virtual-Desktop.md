@@ -27,6 +27,7 @@ docker compose exec sh bash
 apt update
 apt install fonts-thai-tlwg chromium-browser pulseaudio wget curl -y
 echo 'load-module module-null-sink sink_name=virtual sink_properties=device.description=Virtual' | tee /etc/pulse/default.pa.d/vac.pa
+wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
 ```
 
 ```
